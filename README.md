@@ -10,12 +10,9 @@ GOAL reporting for **Ballentine Insurance Group**, deployed as a static site on 
 | `reports/blended-campaign-performance-last-60-days.html` | Blended Campaign Performance, last 60 days (Oct 10 to Dec 8, 2026) |
 | `reports/auto-campaign-performance-last-60-days.html` | Auto Campaign Performance, last 60 days |
 | `reports/home-campaign-performance-last-60-days.html` | Home Campaign Performance, last 60 days |
-| `reports/auto-campaign-configuration-2026-10-01.html` | Auto (Homeowner) Campaign Configuration 2026-10-01 |
-| `reports/home-campaign-configuration-2026-10-01.html` | Home Campaign Configuration 2026-10-01 |
-| `reports/phone-system-comparison-2026-10-01.html` | Phone System Comparison 2026-10-01 |
 
 Homepage: `index.html` (report hub). Each report is a single self-contained HTML file. The only
-external request is the Sora/Outfit (performance reports and hub) or Inter (setup reports) webfont from Google Fonts. There is no build step and
+external request is the Sora/Outfit webfont from Google Fonts. There is no build step and
 there are no dependencies.
 
 ## Deploying on Vercel
