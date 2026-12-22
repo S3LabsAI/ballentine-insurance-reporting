@@ -10,7 +10,7 @@ GOAL reporting for **Ballentine Insurance Group**, deployed as a static site on 
 | `reports/blended-campaign-performance-last-60-days.html` | Blended Campaign Performance, last 60 days (Oct 24 to Dec 22, 2026) and last 30 days (Nov 23 to Dec 22, 2026) |
 | `reports/auto-campaign-performance-last-60-days.html` | Auto Campaign Performance, last 60 and 30 days |
 | `reports/home-campaign-performance-last-60-days.html` | Home Campaign Performance, last 60 and 30 days |
-| `reports/inbound-call-performance-last-60-days.html` | Inbound Call Performance, last 60 days with a 30-day comparison (Oct 10 to Dec 8, 2026) |
+| `reports/inbound-call-performance-last-60-days.html` | Inbound Call Performance, last 60 and 30 days |
 
 Homepage: `index.html` (report hub). Each report is a single self-contained HTML file. The only
 external request is the Sora/Outfit webfont from Google Fonts. There is no build step and
