@@ -16,7 +16,7 @@ try{if(n===sys())localStorage.removeItem(k);else localStorage.setItem(k,n);}catc
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
-<title>Ballentine Insurance Group · Inbound Call Performance · Last 60 Days</title>
+<title>Ballentine Insurance Group · Inbound Call Performance · Last 60 and 30 Days</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
@@ -242,6 +242,14 @@ body{margin:0;}
 .side .back:hover{background:var(--surface-raised);color:var(--brand-text);}
 .side .back svg{width:14px;height:14px;}
 @media print{ .side .back{display:none !important;} }
+
+/* ---------- Reporting period headings (60-day and 30-day parts) ---------- */
+.period{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 28px;padding-bottom:14px;border-bottom:2px solid var(--brand);}
+.period h2{font-family:'Sora',system-ui,sans-serif;font-size:26px;font-weight:700;color:var(--ink);letter-spacing:-.5px;line-height:1.2;margin:0;}
+.period span{font-size:15px;color:var(--ink-muted);}
+.side nav .ng{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-muted);margin:14px 0 4px;}
+.side nav .ng:first-child{margin-top:0;}
+@media print{ .period{break-after:avoid;page-break-after:avoid;} }
 </style>
 </head>
 <body>
@@ -255,203 +263,259 @@ body{margin:0;}
     <div class="eb">Inbound Call Performance</div>
     <div class="rule"></div>
     <h1>Ballentine Insurance Group</h1>
-    <div class="who">Prepared for <b>Bret Ballentine</b><br>Missouri &amp; Kansas<br>Inbound Calls · Last 60 days</div>
+    <div class="who">Prepared for <b>Bret Ballentine</b><br>Missouri &amp; Kansas<br>Inbound Calls · Last 60 and 30 days</div>
     <nav aria-label="Report sections">
-      <a href="#s1"><span class="ix">01</span>Key Metrics</a>
-      <a href="#s2"><span class="ix">02</span>Last 30 vs. Last 60 Days</a>
-      <a href="#s3"><span class="ix">03</span>Answer Rate</a>
-      <a href="#s4"><span class="ix">04</span>Call Funnel</a>
-      <a href="#s5"><span class="ix">05</span>Pickup Speed</a>
-      <a href="#s6"><span class="ix">06</span>Recommendations</a>
-    </nav>
+<div class="ng">Last 60 Days</div>
+<a href="#s1"><span class="ix">01</span>Key Metrics</a>
+<a href="#s2"><span class="ix">02</span>Answer Rate</a>
+<a href="#s3"><span class="ix">03</span>Call Funnel</a>
+<a href="#s4"><span class="ix">04</span>Pickup Speed</a>
+<div class="ng">Last 30 Days</div>
+<a href="#s5"><span class="ix">05</span>Key Metrics</a>
+<a href="#s6"><span class="ix">06</span>Answer Rate</a>
+<a href="#s7"><span class="ix">07</span>Call Funnel</a>
+<a href="#s8"><span class="ix">08</span>Pickup Speed</a>
+<div class="ng">Next Steps</div>
+<a href="#s9"><span class="ix">09</span>Recommendations</a>
+</nav>
     <div class="foot">GOAL Performance Marketing<br>Call metrics calculated based on inbound calls.</div>
   </aside>
 
   <main class="main">
 
     <div class="strip">
-      <div class="f"><span class="l">Reporting period</span><span class="v">Last 60 days · Oct 10 to Dec 8, 2026</span></div>
+      <div class="f"><span class="l">Reporting period</span><span class="v">Last 60 days · Oct 24 to Dec 22, 2026<br>Last 30 days · Nov 23 to Dec 22, 2026</span></div>
       <div class="f"><span class="l">Lines</span><span class="v">Home · Auto · MO + KS</span></div>
       <div class="f"><span class="l">Lead source</span><span class="v">Calls from GOAL campaigns</span></div>
       <span class="badge">Inbound Calls</span>
     </div>
 
     <section class="block" id="s1">
-      <div class="bhead"><span class="ix">01</span><div><h2>Key Metrics</h2><p>Last 60 days · Oct 10 to Dec 8, 2026</p></div></div>
-      <div class="kgrid">
-        <div class="kc"><div class="v">21</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
-        <div class="kc hl"><div class="v">62%</div><div class="k">Answer Rate</div><div class="d">13 of 21 calls</div></div>
-        <div class="kc"><div class="v">8</div><div class="k">Missed Calls</div><div class="d">38% of calls</div></div>
-        <div class="kc"><div class="v">48%</div><div class="k">Quote Rate</div><div class="d">10 quotes from 21 calls</div></div>
-        <div class="kc"><div class="v">1</div><div class="k">Policies Bound</div><div class="d">4.8% of calls</div></div>
-        <div class="kc"><div class="v">2</div><div class="k">Hours on the Phone</div><div class="d">Talk time on answered calls</div></div>
-      </div>
-    </section>
-    <section class="block" id="s2">
-      <div class="bhead"><span class="ix">02</span><div><h2>Last 30 vs. Last 60 Days</h2><p>Nov 9 to Dec 8 and Oct 10 to Dec 8, 2026</p></div></div>
-      <div class="panel tscroll">
-        <table class="ltable">
-          <thead><tr><th>Metric</th><th class="r">Last 30 days</th><th class="r">Last 60 days</th><th>Notes</th></tr></thead>
-          <tbody>
-              <tr>
-                <td><div class="nm">Inbound calls</div></td>
-                <td class="r"><span class="big">13</span></td>
-                <td class="r"><span class="big">21</span></td>
-                <td><div class="sub">13 of the 21 calls came in the most recent 30 days.</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm">Answered</div></td>
-                <td class="r"><span class="big">8</span></td>
-                <td class="r"><span class="big">13</span></td>
-                <td><div class="sub">Picked up live.</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm">Answer rate</div></td>
-                <td class="r"><span class="big">62%</span></td>
-                <td class="r"><span class="big">62%</span></td>
-                <td><div class="sub">Answered calls as a share of inbound calls.</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm">Missed</div></td>
-                <td class="r"><span class="big">5</span></td>
-                <td class="r"><span class="big">8</span></td>
-                <td><div class="sub">Rang without a pickup.</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm">Quotes</div></td>
-                <td class="r"><span class="big">5</span></td>
-                <td class="r"><span class="big">10</span></td>
-                <td><div class="sub">Quotes per answered call: 62% (30 days), 77% (60 days).</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm">Policies bound</div></td>
-                <td class="r"><span class="big">0</span></td>
-                <td class="r"><span class="big">1</span></td>
-                <td><div class="sub">Bound from an inbound call.</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm">Talk time</div></td>
-                <td class="r"><span class="big">1 hour</span></td>
-                <td class="r"><span class="big">2 hours</span></td>
-                <td><div class="sub">Rounded to the hour.</div></td>
-              </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-    <section class="block" id="s3">
-      <div class="bhead"><span class="ix">03</span><div><h2>Answer Rate</h2><p>Last 60 days · Oct 10 to Dec 8, 2026</p></div></div>
-      <div class="split">
-        <div class="panel">
-          <div class="pt">Call Outcome</div>
-          <div class="donut-wrap">
-            <div class="donut">
-              <svg viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Call Outcome: Answered 13, Missed 8">
-                <circle class="track" cx="21" cy="21" r="15.915" fill="none" stroke-width="6"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="6" stroke-dasharray="0 100" data-dash="61.9" transform="rotate(-90 21 21)"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="6" stroke-dasharray="0 100" data-dash="38.1" data-offset="61.9" transform="rotate(-90 21 21)"></circle>
-              </svg>
-              <div class="center"><div class="n">21</div><div class="l">calls</div></div>
-            </div>
-            <div class="legend">
-              <div class="li"><span class="sw" style="background:var(--s1)"></span><span class="nm">Answered</span><span class="vl">13</span></div><div class="li"><span class="sw" style="background:var(--s2)"></span><span class="nm">Missed</span><span class="vl">8</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="panel tscroll">
-          <table class="ltable">
-            <thead><tr><th>Outcome</th><th class="r">Calls</th><th class="r">Share</th><th>Notes</th></tr></thead>
-            <tbody>
-              <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s1)"></span>Answered</div></td>
-                <td class="r"><span class="big">13</span></td>
-                <td class="r"><span class="big">62%</span></td>
-                <td><div class="sub">About 2 hours of talk time; 10 quotes and 1 policy.</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s2)"></span>Missed</div></td>
-                <td class="r"><span class="big">8</span></td>
-                <td class="r"><span class="big">38%</span></td>
-                <td><div class="sub">Rang without a pickup.</div></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-    <section class="block" id="s4">
-      <div class="bhead"><span class="ix">04</span><div><h2>Call Funnel</h2><p>Last 60 days · Oct 10 to Dec 8, 2026</p></div></div>
-      <div class="fpanel">
-        <div class="fstep"><div class="lab">Inbound calls<small>from prospects</small></div><div class="fbar"><i class="pre" data-w="100">21</i></div><div class="pct"><b>100%</b></div></div>
-        <div class="fdiv">Call funnel · rates based on inbound calls</div>
-        <div class="fstep"><div class="lab">Answered<small>picked up</small></div><div class="fbar"><i class="cv" data-w="79">13</i></div><div class="pct"><b>62%</b><span>of calls</span></div></div>
-        <div class="fstep"><div class="lab">Quotes<small>presented</small></div><div class="fbar"><i class="cv" data-w="69">10</i></div><div class="pct"><b>48%</b><span>of calls</span></div></div>
-        <div class="fstep"><div class="lab">Policies<small>bound</small></div><div class="fbar"><i class="cv end" data-w="22">1</i></div><div class="pct"><b>4.8%</b><span>of calls</span></div></div>
-        <div class="fnote">Answer rate <b>62%</b> (13 of 21 calls). Quote rate <b>48%</b> (10 of 21). Quotes per answered call <b>77%</b> (10 of 13). Call to sale <b>4.8%</b> (1 of 21).</div>
-      </div>
-    </section>
-    <section class="block" id="s5">
-      <div class="bhead"><span class="ix">05</span><div><h2>Pickup Speed</h2><p>Last 60 days · Oct 10 to Dec 8, 2026 · seconds to pickup</p></div></div>
-      <div class="fpanel">
-        <div class="fhead">Calls by pickup time</div>
-        <div class="fstep"><div class="lab">1 second</div><div class="fbar"><i class="cv" data-w="100"></i></div><div class="pct"><b>14</b><span>7 answered</span></div></div>
-        <div class="fstep"><div class="lab">3 seconds</div><div class="fbar"><i class="cv" data-w="14"></i></div><div class="pct"><b>2</b><span>2 answered</span></div></div>
-        <div class="fstep"><div class="lab">4 seconds</div><div class="fbar"><i class="cv" data-w="7"></i></div><div class="pct"><b>1</b><span>1 answered</span></div></div>
-        <div class="fstep"><div class="lab">6 seconds</div><div class="fbar"><i class="cv" data-w="29"></i></div><div class="pct"><b>4</b><span>3 answered</span></div></div>
-        <div class="fnote">14 of 21 calls (67%) recorded a 1-second pickup time; 7 of them were answered. Calls at 3 seconds or more: <b>6 answered of 7</b>.</div>
-      </div>
-      <div class="panel tscroll" style="margin-top:16px;">
-        <table class="ltable">
-          <thead><tr><th>Pickup time</th><th class="r">Calls</th><th class="r">Answered</th><th class="r">Missed</th><th class="r">Quotes</th><th class="r">Policies</th></tr></thead>
-          <tbody>
-            <tr>
-              <td><div class="nm">1 second</div></td>
-              <td class="r"><span class="big">14</span></td>
-              <td class="r"><span class="big">7</span></td>
-              <td class="r"><span class="big">7</span></td>
-              <td class="r"><span class="big">6</span></td>
-              <td class="r"><span class="big">0</span></td>
-            </tr>
-            <tr>
-              <td><div class="nm">3 seconds</div></td>
-              <td class="r"><span class="big">2</span></td>
-              <td class="r"><span class="big">2</span></td>
-              <td class="r"><span class="big">0</span></td>
-              <td class="r"><span class="big">2</span></td>
-              <td class="r"><span class="big">0</span></td>
-            </tr>
-            <tr>
-              <td><div class="nm">4 seconds</div></td>
-              <td class="r"><span class="big">1</span></td>
-              <td class="r"><span class="big">1</span></td>
-              <td class="r"><span class="big">0</span></td>
-              <td class="r"><span class="big">1</span></td>
-              <td class="r"><span class="big">0</span></td>
-            </tr>
-            <tr>
-              <td><div class="nm">6 seconds</div></td>
-              <td class="r"><span class="big">4</span></td>
-              <td class="r"><span class="big">3</span></td>
-              <td class="r"><span class="big">1</span></td>
-              <td class="r"><span class="big">1</span></td>
-              <td class="r"><span class="big">1</span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-    <section class="block" id="s6" style="margin-bottom:0;">
-      <div class="bhead"><span class="ix">06</span><div><h2>Recommendations</h2><p>Next review period</p></div></div>
-      <div class="plan">
-        <div class="pstep"><div class="num">1</div><div><div class="h">Answer Every Inbound Call<span class="tag neutral">Agency</span></div><div class="b">Cover the inbound line through business hours so calls from GOAL ads are picked up live.</div><div class="m"><b>Metric behind it:</b> 8 of 21 calls (38%) were missed in the last 60 days, and 5 of 13 in the last 30.</div></div></div>
-        <div class="pstep"><div class="num">2</div><div><div class="h">Call Back Missed Calls Within 5 Minutes<span class="tag neutral">Agency</span></div><div class="b">Return every missed call and send a text within minutes of the missed ring.</div><div class="m"><b>Metric behind it:</b> 8 missed calls in the period.</div></div></div>
-        <div class="pstep"><div class="num">3</div><div><div class="h">Add Overflow Coverage<span class="tag neutral">Agency</span></div><div class="b">Route calls to a backup line or team member when the primary line is busy.</div><div class="m"><b>Metric behind it:</b> answer rate is 62% (13 of 21 calls).</div></div></div>
-        <div class="pstep"><div class="num">4</div><div><div class="h">Follow Up on Every Quote From a Call<span class="tag neutral">Agency</span></div><div class="b">Set a follow-up schedule for each quote given on a call until the prospect makes a decision.</div><div class="m"><b>Metric behind it:</b> 10 quotes and 1 policy came from 13 answered calls.</div></div></div>
-      </div>
-    </section>
+<div class="period"><h2>Last 60 Days</h2><span>Oct 24 to Dec 22, 2026</span></div>
+<div class="bhead"><span class="ix">01</span><div><h2>Key Metrics</h2><p>Last 60 days · Oct 24 to Dec 22, 2026</p></div></div>
+<div class="kgrid">
+<div class="kc"><div class="v">22</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
+<div class="kc hl"><div class="v">64%</div><div class="k">Answer Rate</div><div class="d">14 of 22 calls</div></div>
+<div class="kc"><div class="v">8</div><div class="k">Missed Calls</div><div class="d">36% of calls</div></div>
+<div class="kc"><div class="v">55%</div><div class="k">Quote Rate</div><div class="d">12 quotes from 22 calls</div></div>
+<div class="kc"><div class="v">3</div><div class="k">Policies Bound</div><div class="d">14% of calls</div></div>
+<div class="kc"><div class="v">2</div><div class="k">Hours on the Phone</div><div class="d">Talk time on answered calls</div></div>
+</div>
+</section>
 
+<section class="block" id="s2">
 
-    <div class="mfoot"><span>Call metrics calculated based on inbound calls.</span><span>GOAL · Last 60 days · Oct 10 to Dec 8, 2026</span></div>
+<div class="bhead"><span class="ix">02</span><div><h2>Answer Rate</h2><p>Last 60 days · Oct 24 to Dec 22, 2026</p></div></div>
+<div class="split">
+<div class="panel">
+<div class="pt">Call Outcome</div>
+<div class="donut-wrap">
+<div class="donut">
+<svg viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Call Outcome: Answered 14, Missed 8">
+<circle class="track" cx="21" cy="21" r="15.915" fill="none" stroke-width="6"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="6" stroke-dasharray="0 100" data-dash="63.6" data-offset="0.0" transform="rotate(-90 21 21)"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="6" stroke-dasharray="0 100" data-dash="36.4" data-offset="63.6" transform="rotate(-90 21 21)"></circle>
+</svg>
+<div class="center"><div class="n">22</div><div class="l">calls</div></div>
+</div>
+<div class="legend">
+<div class="li"><span class="sw" style="background:var(--s1)"></span><span class="nm">Answered</span><span class="vl">14</span></div>
+<div class="li"><span class="sw" style="background:var(--s2)"></span><span class="nm">Missed</span><span class="vl">8</span></div>
+</div>
+</div>
+</div>
+<div class="panel tscroll">
+<table class="ltable">
+<thead><tr><th>Outcome</th><th class="r">Calls</th><th class="r">Share</th><th>Notes</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s1)"></span>Answered</div></td>
+<td class="r"><span class="big">14</span></td>
+<td class="r"><span class="big">64%</span></td>
+<td><div class="sub">About 2 hours of talk time; 12 quotes and 3 policies.</div></td>
+</tr>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s2)"></span>Missed</div></td>
+<td class="r"><span class="big">8</span></td>
+<td class="r"><span class="big">36%</span></td>
+<td><div class="sub">Rang without a pickup.</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="block" id="s3">
+
+<div class="bhead"><span class="ix">03</span><div><h2>Call Funnel</h2><p>Last 60 days · Oct 24 to Dec 22, 2026</p></div></div>
+<div class="fpanel">
+<div class="fstep"><div class="lab">Inbound calls<small>from prospects</small></div><div class="fbar"><i class="pre" data-w="100">22</i></div><div class="pct"><b>100%</b></div></div>
+<div class="fdiv">Call funnel · rates based on inbound calls</div>
+<div class="fstep"><div class="lab">Answered<small>picked up</small></div><div class="fbar"><i class="cv" data-w="87">14</i></div><div class="pct"><b>64%</b><span>of calls</span></div></div>
+<div class="fstep"><div class="lab">Quotes<small>presented</small></div><div class="fbar"><i class="cv" data-w="83">12</i></div><div class="pct"><b>55%</b><span>of calls</span></div></div>
+<div class="fstep"><div class="lab">Policies<small>bound</small></div><div class="fbar"><i class="cv end" data-w="43">3</i></div><div class="pct"><b>14%</b><span>of calls</span></div></div>
+<div class="fnote">Answer rate <b>64%</b> (14 of 22 calls). Quote rate <b>55%</b> (12 of 22). Quotes per answered call <b>86%</b> (12 of 14). Call to sale <b>14%</b> (3 of 22).</div>
+</div>
+</section>
+
+<section class="block" id="s4">
+
+<div class="bhead"><span class="ix">04</span><div><h2>Pickup Speed</h2><p>Last 60 days · Oct 24 to Dec 22, 2026 · seconds to pickup</p></div></div>
+<div class="fpanel">
+<div class="fhead">Calls by pickup time</div>
+<div class="fstep"><div class="lab">1 second</div><div class="fbar"><i class="cv" data-w="100"></i></div><div class="pct"><b>18</b><span>11 answered</span></div></div>
+<div class="fstep"><div class="lab">3 seconds</div><div class="fbar"><i class="cv" data-w="6"></i></div><div class="pct"><b>1</b><span>1 answered</span></div></div>
+<div class="fstep"><div class="lab">6 seconds</div><div class="fbar"><i class="cv" data-w="17"></i></div><div class="pct"><b>3</b><span>2 answered</span></div></div>
+<div class="fnote">18 of 22 calls (82%) recorded a 1-second pickup time; 11 of them were answered.</div>
+</div>
+<div class="panel tscroll" style="margin-top:16px;">
+<table class="ltable">
+<thead><tr><th>Pickup time</th><th class="r">Calls</th><th class="r">Answered</th><th class="r">Missed</th><th class="r">Quotes</th><th class="r">Policies</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="nm">1 second</div></td>
+<td class="r"><span class="big">18</span></td>
+<td class="r"><span class="big">11</span></td>
+<td class="r"><span class="big">7</span></td>
+<td class="r"><span class="big">11</span></td>
+<td class="r"><span class="big">3</span></td>
+</tr>
+<tr>
+<td><div class="nm">3 seconds</div></td>
+<td class="r"><span class="big">1</span></td>
+<td class="r"><span class="big">1</span></td>
+<td class="r"><span class="big">0</span></td>
+<td class="r"><span class="big">1</span></td>
+<td class="r"><span class="big">0</span></td>
+</tr>
+<tr>
+<td><div class="nm">6 seconds</div></td>
+<td class="r"><span class="big">3</span></td>
+<td class="r"><span class="big">2</span></td>
+<td class="r"><span class="big">1</span></td>
+<td class="r"><span class="big">0</span></td>
+<td class="r"><span class="big">0</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="block" id="s5">
+<div class="period"><h2>Last 30 Days</h2><span>Nov 23 to Dec 22, 2026</span></div>
+<div class="bhead"><span class="ix">05</span><div><h2>Key Metrics</h2><p>Last 30 days · Nov 23 to Dec 22, 2026</p></div></div>
+<div class="kgrid">
+<div class="kc"><div class="v">16</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
+<div class="kc hl"><div class="v">62.5%</div><div class="k">Answer Rate</div><div class="d">10 of 16 calls</div></div>
+<div class="kc"><div class="v">6</div><div class="k">Missed Calls</div><div class="d">37.5% of calls</div></div>
+<div class="kc"><div class="v">56%</div><div class="k">Quote Rate</div><div class="d">9 quotes from 16 calls</div></div>
+<div class="kc"><div class="v">3</div><div class="k">Policies Bound</div><div class="d">19% of calls</div></div>
+<div class="kc"><div class="v">2</div><div class="k">Hours on the Phone</div><div class="d">Talk time on answered calls</div></div>
+</div>
+</section>
+
+<section class="block" id="s6">
+
+<div class="bhead"><span class="ix">06</span><div><h2>Answer Rate</h2><p>Last 30 days · Nov 23 to Dec 22, 2026</p></div></div>
+<div class="split">
+<div class="panel">
+<div class="pt">Call Outcome</div>
+<div class="donut-wrap">
+<div class="donut">
+<svg viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Call Outcome: Answered 10, Missed 6">
+<circle class="track" cx="21" cy="21" r="15.915" fill="none" stroke-width="6"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="6" stroke-dasharray="0 100" data-dash="62.5" data-offset="0.0" transform="rotate(-90 21 21)"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="6" stroke-dasharray="0 100" data-dash="37.5" data-offset="62.5" transform="rotate(-90 21 21)"></circle>
+</svg>
+<div class="center"><div class="n">16</div><div class="l">calls</div></div>
+</div>
+<div class="legend">
+<div class="li"><span class="sw" style="background:var(--s1)"></span><span class="nm">Answered</span><span class="vl">10</span></div>
+<div class="li"><span class="sw" style="background:var(--s2)"></span><span class="nm">Missed</span><span class="vl">6</span></div>
+</div>
+</div>
+</div>
+<div class="panel tscroll">
+<table class="ltable">
+<thead><tr><th>Outcome</th><th class="r">Calls</th><th class="r">Share</th><th>Notes</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s1)"></span>Answered</div></td>
+<td class="r"><span class="big">10</span></td>
+<td class="r"><span class="big">62.5%</span></td>
+<td><div class="sub">About 2 hours of talk time; 9 quotes and 3 policies.</div></td>
+</tr>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s2)"></span>Missed</div></td>
+<td class="r"><span class="big">6</span></td>
+<td class="r"><span class="big">37.5%</span></td>
+<td><div class="sub">Rang without a pickup.</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="block" id="s7">
+
+<div class="bhead"><span class="ix">07</span><div><h2>Call Funnel</h2><p>Last 30 days · Nov 23 to Dec 22, 2026</p></div></div>
+<div class="fpanel">
+<div class="fstep"><div class="lab">Inbound calls<small>from prospects</small></div><div class="fbar"><i class="pre" data-w="100">16</i></div><div class="pct"><b>100%</b></div></div>
+<div class="fdiv">Call funnel · rates based on inbound calls</div>
+<div class="fstep"><div class="lab">Answered<small>picked up</small></div><div class="fbar"><i class="cv" data-w="85">10</i></div><div class="pct"><b>62.5%</b><span>of calls</span></div></div>
+<div class="fstep"><div class="lab">Quotes<small>presented</small></div><div class="fbar"><i class="cv" data-w="82">9</i></div><div class="pct"><b>56%</b><span>of calls</span></div></div>
+<div class="fstep"><div class="lab">Policies<small>bound</small></div><div class="fbar"><i class="cv end" data-w="47">3</i></div><div class="pct"><b>19%</b><span>of calls</span></div></div>
+<div class="fnote">Answer rate <b>62.5%</b> (10 of 16 calls). Quote rate <b>56%</b> (9 of 16). Quotes per answered call <b>90%</b> (9 of 10). Call to sale <b>19%</b> (3 of 16).</div>
+</div>
+</section>
+
+<section class="block" id="s8">
+
+<div class="bhead"><span class="ix">08</span><div><h2>Pickup Speed</h2><p>Last 30 days · Nov 23 to Dec 22, 2026 · seconds to pickup</p></div></div>
+<div class="fpanel">
+<div class="fhead">Calls by pickup time</div>
+<div class="fstep"><div class="lab">1 second</div><div class="fbar"><i class="cv" data-w="100"></i></div><div class="pct"><b>15</b><span>9 answered</span></div></div>
+<div class="fstep"><div class="lab">6 seconds</div><div class="fbar"><i class="cv" data-w="7"></i></div><div class="pct"><b>1</b><span>1 answered</span></div></div>
+<div class="fnote">15 of 16 calls (94%) recorded a 1-second pickup time; 9 of them were answered.</div>
+</div>
+<div class="panel tscroll" style="margin-top:16px;">
+<table class="ltable">
+<thead><tr><th>Pickup time</th><th class="r">Calls</th><th class="r">Answered</th><th class="r">Missed</th><th class="r">Quotes</th><th class="r">Policies</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="nm">1 second</div></td>
+<td class="r"><span class="big">15</span></td>
+<td class="r"><span class="big">9</span></td>
+<td class="r"><span class="big">6</span></td>
+<td class="r"><span class="big">9</span></td>
+<td class="r"><span class="big">3</span></td>
+</tr>
+<tr>
+<td><div class="nm">6 seconds</div></td>
+<td class="r"><span class="big">1</span></td>
+<td class="r"><span class="big">1</span></td>
+<td class="r"><span class="big">0</span></td>
+<td class="r"><span class="big">0</span></td>
+<td class="r"><span class="big">0</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="block" id="s9" style="margin-bottom:0;">
+<div class="bhead"><span class="ix">09</span><div><h2>Recommendations</h2><p>Next review period</p></div></div>
+<div class="plan">
+<div class="pstep"><div class="num">1</div><div><div class="h">Answer Every Inbound Call<span class="tag neutral">Agency</span></div><div class="b">Cover the inbound line through business hours so calls from GOAL ads are picked up live.</div><div class="m"><b>Metric behind it:</b> 8 of 22 calls (36%) were missed in the last 60 days; 6 of 16 calls (37.5%) were missed in the last 30 days.</div></div></div>
+<div class="pstep"><div class="num">2</div><div><div class="h">Call Back Missed Calls Within 5 Minutes<span class="tag neutral">Agency</span></div><div class="b">Return every missed call and send a text within minutes of the missed ring.</div><div class="m"><b>Metric behind it:</b> 8 missed calls in the last 60 days; 6 missed calls in the last 30 days.</div></div></div>
+<div class="pstep"><div class="num">3</div><div><div class="h">Add Overflow Coverage<span class="tag neutral">Agency</span></div><div class="b">Route calls to a backup line or team member when the primary line is busy.</div><div class="m"><b>Metric behind it:</b> answer rate was 64% (14 of 22 calls) in the last 60 days; answer rate was 62.5% (10 of 16 calls) in the last 30 days.</div></div></div>
+<div class="pstep"><div class="num">4</div><div><div class="h">Follow Up on Every Quote From a Call<span class="tag neutral">Agency</span></div><div class="b">Set a follow-up schedule for each quote given on a call until the prospect makes a decision.</div><div class="m"><b>Metric behind it:</b> 12 quotes and 3 policies came from 14 answered calls in the last 60 days; 9 quotes and 3 policies came from 10 answered calls in the last 30 days.</div></div></div>
+</div>
+</section>
+
+<div class="mfoot"><span>Call metrics calculated based on inbound calls.</span><span>GOAL · Last 60 days (Oct 24 to Dec 22, 2026) and last 30 days (Nov 23 to Dec 22, 2026)</span></div>
 
   </main>
 </div>
