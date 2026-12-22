@@ -182,6 +182,13 @@ body{margin:0;}
 
 .rc .sper{font-size:12px;font-weight:600;color:var(--ink-muted);margin-top:14px;}
 .rc .sper + .stats{margin-top:6px;}
+
+/* ---------- 60-day and 30-day snapshots side by side ---------- */
+.snaps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 32px;align-items:start;}
+.snaps .kgrid{grid-template-columns:repeat(2,minmax(0,1fr));}
+@media (max-width:900px){ .snaps{grid-template-columns:minmax(0,1fr);} }
+@media (max-width:560px){ .snaps .kgrid{grid-template-columns:minmax(0,1fr);} }
+@media print{ .snaps{grid-template-columns:repeat(2,minmax(0,1fr));} }
 </style>
 </head>
 <body>
@@ -213,7 +220,8 @@ body{margin:0;}
       <span class="badge">4 reports</span>
     </div>
 
-    <section class="block" id="snapshot">
+    <div class="snaps">
+<section class="block" id="snapshot">
 <div class="bhead"><span class="ix">01</span><div><h2>Account Snapshot: Last 60 Days</h2><p>Auto + Home (MO + KS) · Oct 24 to Dec 22, 2026</p></div></div>
 <div class="kgrid">
 <div class="kc"><div class="v">264</div><div class="k">Leads</div><div class="d">Auto + Home</div></div>
@@ -236,8 +244,9 @@ body{margin:0;}
 <div class="kc"><div class="v">14</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
 </div>
 </section>
+</div>
 
-<section class="block" id="campaign">
+    <section class="block" id="campaign">
       <div class="bhead"><span class="ix">03</span><div><h2>Campaign Reports</h2><p>Results for each campaign over the last 60 days and the last 30 days</p></div></div>
       <div class="rgrid">
         <a class="rc" href="reports/blended-campaign-performance-last-60-days.html">
