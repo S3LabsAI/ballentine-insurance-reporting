@@ -16,7 +16,7 @@ try{if(n===sys())localStorage.removeItem(k);else localStorage.setItem(k,n);}catc
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
-<title>Ballentine Insurance Group · Home Campaign Performance · Last 60 Days</title>
+<title>Ballentine Insurance Group · Home Campaign Performance · Last 60 and 30 Days</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
@@ -242,6 +242,14 @@ body{margin:0;}
 .side .back:hover{background:var(--surface-raised);color:var(--brand-text);}
 .side .back svg{width:14px;height:14px;}
 @media print{ .side .back{display:none !important;} }
+
+/* ---------- Reporting period headings (60-day and 30-day parts) ---------- */
+.period{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;margin:0 0 28px;padding-bottom:14px;border-bottom:2px solid var(--brand);}
+.period h2{font-family:'Sora',system-ui,sans-serif;font-size:26px;font-weight:700;color:var(--ink);letter-spacing:-.5px;line-height:1.2;margin:0;}
+.period span{font-size:15px;color:var(--ink-muted);}
+.side nav .ng{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-muted);margin:14px 0 4px;}
+.side nav .ng:first-child{margin-top:0;}
+@media print{ .period{break-after:avoid;page-break-after:avoid;} }
 </style>
 </head>
 <body>
@@ -255,115 +263,204 @@ body{margin:0;}
     <div class="eb">Performance Review</div>
     <div class="rule"></div>
     <h1>Ballentine Insurance Group</h1>
-    <div class="who">Prepared for <b>Bret Ballentine</b><br>Missouri &amp; Kansas<br>Home · Last 60 days</div>
+    <div class="who">Prepared for <b>Bret Ballentine</b><br>Missouri &amp; Kansas<br>Home · Last 60 and 30 days</div>
     <nav aria-label="Report sections">
-      <a href="#s1"><span class="ix">01</span>Key Metrics</a>
-      <a href="#s2"><span class="ix">02</span>Performance by Source Type</a>
-      <a href="#s3"><span class="ix">03</span>Conversion Funnel</a>
-      <a href="#s4"><span class="ix">04</span>Recommendations</a>
-    </nav>
+<div class="ng">Last 60 Days</div>
+<a href="#s1"><span class="ix">01</span>Key Metrics</a>
+<a href="#s2"><span class="ix">02</span>Performance by Source Type</a>
+<a href="#s3"><span class="ix">03</span>Conversion Funnel</a>
+<div class="ng">Last 30 Days</div>
+<a href="#s4"><span class="ix">04</span>Key Metrics</a>
+<a href="#s5"><span class="ix">05</span>Performance by Source Type</a>
+<a href="#s6"><span class="ix">06</span>Conversion Funnel</a>
+<div class="ng">Next Steps</div>
+<a href="#s7"><span class="ix">07</span>Recommendations</a>
+</nav>
     <div class="foot">GOAL Performance Marketing<br>All conversion metrics calculated based on Leads, not Clicks.</div>
   </aside>
 
   <main class="main">
 
     <div class="strip">
-      <div class="f"><span class="l">Reporting period</span><span class="v">Last 60 days · Oct 10 to Dec 8, 2026</span></div>
+      <div class="f"><span class="l">Reporting period</span><span class="v">Last 60 days · Oct 24 to Dec 22, 2026<br>Last 30 days · Nov 23 to Dec 22, 2026</span></div>
       <div class="f"><span class="l">Lines</span><span class="v">Home · MO + KS</span></div>
       <div class="f"><span class="l">Lead source</span><span class="v">GOAL branded campaigns</span></div>
       <span class="badge">Home</span>
     </div>
 
     <section class="block" id="s1">
-      <div class="bhead"><span class="ix">01</span><div><h2>Key Metrics</h2><p>Last 60 days · Oct 10 to Dec 8, 2026</p></div></div>
-      <div class="kgrid">
-        <div class="kc"><div class="v">123</div><div class="k">Leads</div><div class="d">Home</div></div>
-        <div class="kc"><div class="v">51%</div><div class="k">Contact Rate</div><div class="d">63 of 123 leads</div></div>
-        <div class="kc"><div class="v">41.5%</div><div class="k">Quote Rate</div><div class="d">51 of 123 leads</div></div>
-        <div class="kc hl"><div class="v">$718</div><div class="k">CPA</div><div class="d">Cost per policy · 2 bound</div></div>
-        <div class="kc"><div class="v">2</div><div class="k">Policies Bound</div><div class="d">Home</div></div>
-        <div class="kc"><div class="v">12</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
-      </div>
-    </section>
-    <section class="block" id="s2">
-      <div class="bhead"><span class="ix">02</span><div><h2>Performance by Source Type</h2><p>Last 60 days · Oct 10 to Dec 8, 2026</p></div></div>
-      <div class="split">
-        <div class="panel">
-          <div class="pt">Lead Mix</div>
-          <div class="donut-wrap">
-            <div class="donut">
-              <svg viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Lead Mix: Tier 3 75, Tier 1 34, Home Search 12, Other 2">
-                <circle class="track" cx="21" cy="21" r="15.915" fill="none" stroke-width="6"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="6" stroke-dasharray="0 100" data-dash="61.0" transform="rotate(-90 21 21)"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="6" stroke-dasharray="0 100" data-dash="27.6" data-offset="61.0" transform="rotate(-90 21 21)"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s3)" stroke-width="6" stroke-dasharray="0 100" data-dash="9.8" data-offset="88.6" transform="rotate(-90 21 21)"></circle>
-                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s4)" stroke-width="6" stroke-dasharray="0 100" data-dash="1.6" data-offset="98.4" transform="rotate(-90 21 21)"></circle>
-              </svg>
-              <div class="center"><div class="n">123</div><div class="l">leads</div></div>
-            </div>
-            <div class="legend">
-              <div class="li"><span class="sw" style="background:var(--s1)"></span><span class="nm">Tier 3</span><span class="vl">75</span></div><div class="li"><span class="sw" style="background:var(--s2)"></span><span class="nm">Tier 1</span><span class="vl">34</span></div><div class="li"><span class="sw" style="background:var(--s3)"></span><span class="nm">Home Search</span><span class="vl">12</span></div><div class="li"><span class="sw" style="background:var(--s4)"></span><span class="nm">Other</span><span class="vl">2</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="panel tscroll">
-          <table class="ltable">
-            <thead><tr><th>Source type</th><th class="r">Leads</th><th class="r">Calls</th><th>Notes</th></tr></thead>
-            <tbody>
-              <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s1)"></span>Tier 3</div><span class="tag blue">Primary</span></td>
-                <td class="r"><span class="big">75</span></td>
-                <td class="r"><span class="big">8</span></td>
-                <td><div class="sub">61% of leads; 44 contacted, 37 quoted, 2 bound. CPA $479.</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s2)"></span>Tier 1</div><span class="tag neutral">Active</span></td>
-                <td class="r"><span class="big">34</span></td>
-                <td class="r"><span class="big">3</span></td>
-                <td><div class="sub">28% of leads; 13 contacted, 10 quoted, 0 bound.</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s3)"></span>Home Search</div><span class="tag neutral">Active</span></td>
-                <td class="r"><span class="big">12</span></td>
-                <td class="r"><span class="big">1</span></td>
-                <td><div class="sub">9.8% of leads; 6 contacted, 4 quoted, 0 bound.</div></td>
-              </tr>
-              <tr>
-                <td><div class="nm"><span class="bd" style="background:var(--s4)"></span>Other</div></td>
-                <td class="r"><span class="big">2</span></td>
-                <td class="r"><span class="big">0</span></td>
-                <td><div class="sub">1.6% of leads; 0 contacted, 0 quoted, 0 bound. Includes Tier 2 and Internal SEO.</div></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-    <section class="block" id="s3">
-      <div class="bhead"><span class="ix">03</span><div><h2>Conversion Funnel</h2><p>Last 60 days · Oct 10 to Dec 8, 2026</p></div></div>
-      <div class="fpanel">
-        <div class="fstep"><div class="lab">Your ad shown<small>impressions</small></div><div class="fbar"><i class="pre" data-w="100">372</i></div><div class="pct"><b>100%</b></div></div>
-        <div class="fstep"><div class="lab">Clicks<small>to your page</small></div><div class="fbar"><i class="pre" data-w="80">159</i></div><div class="pct"><b>43%</b><span>of impressions</span></div></div>
-        <div class="fdiv">Conversion funnel · rates based on Leads</div>
-        <div class="fstep"><div class="lab">Leads<small>submitted</small></div><div class="fbar"><i class="cv" data-w="75">123</i></div><div class="pct"><b>77%</b><span>of clicks</span></div></div>
-        <div class="fstep"><div class="lab">Contacted<small>reached</small></div><div class="fbar"><i class="cv" data-w="54">63</i></div><div class="pct"><b>51%</b><span>of leads</span></div></div>
-        <div class="fstep"><div class="lab">Quotes<small>presented</small></div><div class="fbar"><i class="cv" data-w="48">51</i></div><div class="pct"><b>41.5%</b><span>of leads</span></div></div>
-        <div class="fstep"><div class="lab">Policies<small>bound</small></div><div class="fbar"><i class="cv end" data-w="10">2</i></div><div class="pct"><b>1.6%</b><span>of leads</span></div></div>
-        <div class="fnote">Contact rate <b>51%</b> (63 of 123 leads). Quote rate <b>41.5%</b> (51 of 123). Quote to bind <b>3.9%</b> (2 of 51 quotes). Lead to sale <b>1.6%</b> (2 of 123). CPA <b>$718</b>.</div>
-      </div>
-    </section>
-    <section class="block" id="s4" style="margin-bottom:0;">
-      <div class="bhead"><span class="ix">04</span><div><h2>Recommendations</h2><p>Next review period</p></div></div>
-      <div class="plan">
-        <div class="pstep"><div class="num">1</div><div><div class="h">Follow Up on Every Open Quote<span class="tag neutral">Agency</span></div><div class="b">Set a follow-up schedule for each quote until the prospect makes a decision:</div><div class="cad"><div class="c"><div class="w">Day 1</div><div class="n">same day</div><div class="s">call + text</div></div><div class="c"><div class="w">Days 2&ndash;7</div><div class="n">every 2 days</div><div class="s">call, text, email</div></div><div class="c"><div class="w">Weeks 2&ndash;4</div><div class="n">weekly</div><div class="s">until a decision</div></div></div><div class="m"><b>Metric behind it:</b> 51 leads were quoted and 2 bound, a quote-to-bind rate of 3.9%.</div></div></div>
-        <div class="pstep"><div class="num">2</div><div><div class="h">Work Every Lead Across the First 30 Days<span class="tag neutral">Agency</span></div><div class="b">Keep new leads in an active contact cadence across phone, text, and email before they move to a long-term follow-up cycle:</div><div class="cad"><div class="c"><div class="w">Week 1</div><div class="n">3+/day</div><div class="s">all channels</div></div><div class="c"><div class="w">Week 2</div><div class="n">2+/day</div><div class="s">all channels</div></div><div class="c"><div class="w">Weeks 3&ndash;4</div><div class="n">every 2&ndash;3 days</div><div class="s">all channels</div></div></div><div class="m"><b>Metric behind it:</b> contact rate is 51% (63 of 123 leads).</div></div></div>
-        <div class="pstep"><div class="num">3</div><div><div class="h">Weight Budget Toward Source Types That Bind<span class="tag blue">GOAL</span></div><div class="b">We will review budget by source type against quote and bind outcomes.</div><div class="m"><b>Metric behind it:</b> Tier 3 produced 75 of 123 leads, 37 of 51 quotes and 2 of 2 policies.</div></div></div>
-        <div class="pstep"><div class="num">4</div><div><div class="h">Keep Lead Stages Current in AgencyZoom<span class="tag neutral">Agency</span></div><div class="b">Mark each lead Contacted, Quoted, or Sold as it happens, so the outcomes we import into GOAL show which sources close.</div><div class="m"><b>Metric behind it:</b> 60 of 123 leads show no contact outcome in the period.</div></div></div>
-      </div>
-    </section>
+<div class="period"><h2>Last 60 Days</h2><span>Oct 24 to Dec 22, 2026</span></div>
+<div class="bhead"><span class="ix">01</span><div><h2>Key Metrics</h2><p>Last 60 days · Oct 24 to Dec 22, 2026</p></div></div>
+<div class="kgrid">
+<div class="kc"><div class="v">133</div><div class="k">Leads</div><div class="d">Home</div></div>
+<div class="kc"><div class="v">62%</div><div class="k">Contact Rate</div><div class="d">82 of 133 leads</div></div>
+<div class="kc"><div class="v">47.4%</div><div class="k">Quote Rate</div><div class="d">63 of 133 leads</div></div>
+<div class="kc hl"><div class="v">$801</div><div class="k">CPA</div><div class="d">Cost per policy · 2 bound</div></div>
+<div class="kc"><div class="v">2</div><div class="k">Policies Bound</div><div class="d">Home</div></div>
+<div class="kc"><div class="v">10</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
+</div>
+</section>
 
+<section class="block" id="s2">
+<div class="bhead"><span class="ix">02</span><div><h2>Performance by Source Type</h2><p>Last 60 days · Oct 24 to Dec 22, 2026</p></div></div>
+<div class="split">
+<div class="panel">
+<div class="pt">Lead Mix</div>
+<div class="donut-wrap">
+<div class="donut">
+<svg viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Lead Mix: Tier 3 72, Tier 1 49, Home Search 10, Other 2">
+<circle class="track" cx="21" cy="21" r="15.915" fill="none" stroke-width="6"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="6" stroke-dasharray="0 100" data-dash="54.1" data-offset="0.0" transform="rotate(-90 21 21)"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="6" stroke-dasharray="0 100" data-dash="36.9" data-offset="54.1" transform="rotate(-90 21 21)"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s3)" stroke-width="6" stroke-dasharray="0 100" data-dash="7.5" data-offset="91.0" transform="rotate(-90 21 21)"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s4)" stroke-width="6" stroke-dasharray="0 100" data-dash="1.5" data-offset="98.5" transform="rotate(-90 21 21)"></circle>
+</svg>
+<div class="center"><div class="n">133</div><div class="l">leads</div></div>
+</div>
+<div class="legend">
+<div class="li"><span class="sw" style="background:var(--s1)"></span><span class="nm">Tier 3</span><span class="vl">72</span></div>
+<div class="li"><span class="sw" style="background:var(--s2)"></span><span class="nm">Tier 1</span><span class="vl">49</span></div>
+<div class="li"><span class="sw" style="background:var(--s3)"></span><span class="nm">Home Search</span><span class="vl">10</span></div>
+<div class="li"><span class="sw" style="background:var(--s4)"></span><span class="nm">Other</span><span class="vl">2</span></div>
+</div>
+</div>
+</div>
+<div class="panel tscroll">
+<table class="ltable">
+<thead><tr><th>Source type</th><th class="r">Leads</th><th class="r">Calls</th><th>Notes</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s1)"></span>Tier 3</div><span class="tag blue">Primary</span></td>
+<td class="r"><span class="big">72</span></td>
+<td class="r"><span class="big">7</span></td>
+<td><div class="sub">54% of leads; 52 contacted, 40 quoted, 1 bound. CPA $948.</div></td>
+</tr>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s2)"></span>Tier 1</div><span class="tag neutral">Active</span></td>
+<td class="r"><span class="big">49</span></td>
+<td class="r"><span class="big">2</span></td>
+<td><div class="sub">37% of leads; 23 contacted, 18 quoted, 1 bound. CPA $525.</div></td>
+</tr>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s3)"></span>Home Search</div><span class="tag neutral">Active</span></td>
+<td class="r"><span class="big">10</span></td>
+<td class="r"><span class="big">1</span></td>
+<td><div class="sub">7.5% of leads; 7 contacted, 5 quoted, 0 bound. Includes Home SearchB.</div></td>
+</tr>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s4)"></span>Other</div></td>
+<td class="r"><span class="big">2</span></td>
+<td class="r"><span class="big">0</span></td>
+<td><div class="sub">1.5% of leads; 0 contacted, 0 quoted, 0 bound. Includes Internal SEO and Tier 2.</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
 
-    <div class="mfoot"><span>All conversion metrics calculated based on Leads, not Clicks.</span><span>GOAL · Last 60 days · Oct 10 to Dec 8, 2026</span></div>
+<section class="block" id="s3">
+<div class="bhead"><span class="ix">03</span><div><h2>Conversion Funnel</h2><p>Last 60 days · Oct 24 to Dec 22, 2026</p></div></div>
+<div class="fpanel">
+<div class="fstep"><div class="lab">Your ad shown<small>impressions</small></div><div class="fbar"><i class="pre" data-w="100">361</i></div><div class="pct"><b>100%</b></div></div>
+<div class="fstep"><div class="lab">Clicks<small>to your page</small></div><div class="fbar"><i class="pre" data-w="90">184</i></div><div class="pct"><b>51%</b><span>of impressions</span></div></div>
+<div class="fdiv">Conversion funnel · rates based on Leads</div>
+<div class="fstep"><div class="lab">Leads<small>submitted</small></div><div class="fbar"><i class="cv" data-w="85">133</i></div><div class="pct"><b>72%</b><span>of clicks</span></div></div>
+<div class="fstep"><div class="lab">Contacted<small>reached</small></div><div class="fbar"><i class="cv" data-w="78">82</i></div><div class="pct"><b>62%</b><span>of leads</span></div></div>
+<div class="fstep"><div class="lab">Quotes<small>presented</small></div><div class="fbar"><i class="cv" data-w="74">63</i></div><div class="pct"><b>47.4%</b><span>of leads</span></div></div>
+<div class="fstep"><div class="lab">Policies<small>bound</small></div><div class="fbar"><i class="cv end" data-w="22">2</i></div><div class="pct"><b>1.5%</b><span>of leads</span></div></div>
+<div class="fnote">Contact rate <b>62%</b> (82 of 133 leads). Quote rate <b>47.4%</b> (63 of 133). Quote to bind <b>3.2%</b> (2 of 63 quotes). Lead to sale <b>1.5%</b> (2 of 133). CPA <b>$801</b>.</div>
+</div>
+</section>
+
+<section class="block" id="s4">
+<div class="period"><h2>Last 30 Days</h2><span>Nov 23 to Dec 22, 2026</span></div>
+<div class="bhead"><span class="ix">04</span><div><h2>Key Metrics</h2><p>Last 30 days · Nov 23 to Dec 22, 2026</p></div></div>
+<div class="kgrid">
+<div class="kc"><div class="v">80</div><div class="k">Leads</div><div class="d">Home</div></div>
+<div class="kc"><div class="v">61%</div><div class="k">Contact Rate</div><div class="d">49 of 80 leads</div></div>
+<div class="kc"><div class="v">43.8%</div><div class="k">Quote Rate</div><div class="d">35 of 80 leads</div></div>
+<div class="kc hl"><div class="v">$968</div><div class="k">CPA</div><div class="d">Cost per policy · 1 bound</div></div>
+<div class="kc"><div class="v">1</div><div class="k">Policies Bound</div><div class="d">Home</div></div>
+<div class="kc"><div class="v">6</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
+</div>
+</section>
+
+<section class="block" id="s5">
+<div class="bhead"><span class="ix">05</span><div><h2>Performance by Source Type</h2><p>Last 30 days · Nov 23 to Dec 22, 2026</p></div></div>
+<div class="split">
+<div class="panel">
+<div class="pt">Lead Mix</div>
+<div class="donut-wrap">
+<div class="donut">
+<svg viewBox="0 0 42 42" width="180" height="180" role="img" aria-label="Lead Mix: Tier 1 39, Tier 3 36, Home Search 5">
+<circle class="track" cx="21" cy="21" r="15.915" fill="none" stroke-width="6"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s1)" stroke-width="6" stroke-dasharray="0 100" data-dash="48.8" data-offset="0.0" transform="rotate(-90 21 21)"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s2)" stroke-width="6" stroke-dasharray="0 100" data-dash="45.0" data-offset="48.8" transform="rotate(-90 21 21)"></circle>
+<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="var(--s3)" stroke-width="6" stroke-dasharray="0 100" data-dash="6.2" data-offset="93.8" transform="rotate(-90 21 21)"></circle>
+</svg>
+<div class="center"><div class="n">80</div><div class="l">leads</div></div>
+</div>
+<div class="legend">
+<div class="li"><span class="sw" style="background:var(--s1)"></span><span class="nm">Tier 1</span><span class="vl">39</span></div>
+<div class="li"><span class="sw" style="background:var(--s2)"></span><span class="nm">Tier 3</span><span class="vl">36</span></div>
+<div class="li"><span class="sw" style="background:var(--s3)"></span><span class="nm">Home Search</span><span class="vl">5</span></div>
+</div>
+</div>
+</div>
+<div class="panel tscroll">
+<table class="ltable">
+<thead><tr><th>Source type</th><th class="r">Leads</th><th class="r">Calls</th><th>Notes</th></tr></thead>
+<tbody>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s1)"></span>Tier 1</div><span class="tag blue">Primary</span></td>
+<td class="r"><span class="big">39</span></td>
+<td class="r"><span class="big">2</span></td>
+<td><div class="sub">49% of leads; 19 contacted, 15 quoted, 0 bound.</div></td>
+</tr>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s2)"></span>Tier 3</div><span class="tag neutral">Active</span></td>
+<td class="r"><span class="big">36</span></td>
+<td class="r"><span class="big">4</span></td>
+<td><div class="sub">45% of leads; 26 contacted, 17 quoted, 1 bound. CPA $484.</div></td>
+</tr>
+<tr>
+<td><div class="nm"><span class="bd" style="background:var(--s3)"></span>Home Search</div><span class="tag neutral">Active</span></td>
+<td class="r"><span class="big">5</span></td>
+<td class="r"><span class="big">0</span></td>
+<td><div class="sub">6.2% of leads; 4 contacted, 3 quoted, 0 bound. Includes Home SearchB.</div></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section class="block" id="s6">
+<div class="bhead"><span class="ix">06</span><div><h2>Conversion Funnel</h2><p>Last 30 days · Nov 23 to Dec 22, 2026</p></div></div>
+<div class="fpanel">
+<div class="fstep"><div class="lab">Your ad shown<small>impressions</small></div><div class="fbar"><i class="pre" data-w="100">196</i></div><div class="pct"><b>100%</b></div></div>
+<div class="fstep"><div class="lab">Clicks<small>to your page</small></div><div class="fbar"><i class="pre" data-w="91">116</i></div><div class="pct"><b>59%</b><span>of impressions</span></div></div>
+<div class="fdiv">Conversion funnel · rates based on Leads</div>
+<div class="fstep"><div class="lab">Leads<small>submitted</small></div><div class="fbar"><i class="cv" data-w="85">80</i></div><div class="pct"><b>69%</b><span>of clicks</span></div></div>
+<div class="fstep"><div class="lab">Contacted<small>reached</small></div><div class="fbar"><i class="cv" data-w="77">49</i></div><div class="pct"><b>61%</b><span>of leads</span></div></div>
+<div class="fstep"><div class="lab">Quotes<small>presented</small></div><div class="fbar"><i class="cv" data-w="71">35</i></div><div class="pct"><b>43.8%</b><span>of leads</span></div></div>
+<div class="fstep"><div class="lab">Policies<small>bound</small></div><div class="fbar"><i class="cv end" data-w="12">1</i></div><div class="pct"><b>1.2%</b><span>of leads</span></div></div>
+<div class="fnote">Contact rate <b>61%</b> (49 of 80 leads). Quote rate <b>43.8%</b> (35 of 80). Quote to bind <b>2.9%</b> (1 of 35 quotes). Lead to sale <b>1.2%</b> (1 of 80). CPA <b>$968</b>.</div>
+</div>
+</section>
+
+<section class="block" id="s7" style="margin-bottom:0;">
+<div class="bhead"><span class="ix">07</span><div><h2>Recommendations</h2><p>Next review period</p></div></div>
+<div class="plan">
+<div class="pstep"><div class="num">1</div><div><div class="h">Follow Up on Every Open Quote<span class="tag neutral">Agency</span></div><div class="b">Set a follow-up schedule for each quote until the prospect makes a decision:</div><div class="cad"><div class="c"><div class="w">Day 1</div><div class="n">same day</div><div class="s">call + text</div></div><div class="c"><div class="w">Days 2&ndash;7</div><div class="n">every 2 days</div><div class="s">call, text, email</div></div><div class="c"><div class="w">Weeks 2&ndash;4</div><div class="n">weekly</div><div class="s">until a decision</div></div></div><div class="m"><b>Metric behind it:</b> 63 leads were quoted and 2 bound in the last 60 days, a quote-to-bind rate of 3.2%. In the last 30 days, 35 were quoted and 1 bound (2.9%).</div></div></div>
+<div class="pstep"><div class="num">2</div><div><div class="h">Work Every Lead Across the First 30 Days<span class="tag neutral">Agency</span></div><div class="b">Keep new leads in an active contact cadence across phone, text, and email before they move to a long-term follow-up cycle:</div><div class="cad"><div class="c"><div class="w">Week 1</div><div class="n">3+/day</div><div class="s">all channels</div></div><div class="c"><div class="w">Week 2</div><div class="n">2+/day</div><div class="s">all channels</div></div><div class="c"><div class="w">Weeks 3&ndash;4</div><div class="n">every 2&ndash;3 days</div><div class="s">all channels</div></div></div><div class="m"><b>Metric behind it:</b> contact rate is 62% over 60 days (82 of 133 leads) and 61% over 30 days (49 of 80).</div></div></div>
+<div class="pstep"><div class="num">3</div><div><div class="h">Weight Budget Toward Source Types That Bind<span class="tag blue">GOAL</span></div><div class="b">We will review budget by source type against quote and bind outcomes.</div><div class="m"><b>Metric behind it:</b> in the last 60 days, Tier 3 produced 1 of 2 policies from 72 leads; Tier 1 produced 1 of 2 policies from 49 leads; Home Search produced 0 of 2 policies from 10 leads.</div></div></div>
+<div class="pstep"><div class="num">4</div><div><div class="h">Keep Lead Stages Current in AgencyZoom<span class="tag neutral">Agency</span></div><div class="b">Mark each lead Contacted, Quoted, or Sold as it happens, so the outcomes we import into GOAL show which sources close.</div><div class="m"><b>Metric behind it:</b> 51 of 133 leads in the last 60 days show no contact outcome.</div></div></div>
+</div>
+</section>
+
+<div class="mfoot"><span>All conversion metrics calculated based on Leads, not Clicks.</span><span>GOAL · Last 60 days (Oct 24 to Dec 22, 2026) and last 30 days (Nov 23 to Dec 22, 2026)</span></div>
 
   </main>
 </div>

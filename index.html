@@ -179,6 +179,9 @@ body{margin:0;}
 :root[data-theme="dark"] .theme-toggle:hover{color:#339fff;border-color:#64748b;}
 :root[data-theme="dark"] .theme-toggle .i-sun{display:block;} :root[data-theme="dark"] .theme-toggle .i-moon{display:none;}
 @media print{ .theme-toggle{display:none !important;} }
+
+.rc .sper{font-size:12px;font-weight:600;color:var(--ink-muted);margin-top:14px;}
+.rc .sper + .stats{margin-top:6px;}
 </style>
 </head>
 <body>
@@ -191,77 +194,93 @@ body{margin:0;}
     <div class="eb">Account Reviews</div>
     <div class="rule"></div>
     <h1>Ballentine Insurance Group</h1>
-    <div class="who">Prepared for <b>Bret Ballentine</b><br>Missouri &amp; Kansas<br>Auto + Home · Last 60 days</div>
+    <div class="who">Prepared for <b>Bret Ballentine</b><br>Missouri &amp; Kansas<br>Auto + Home · Last 60 and 30 days</div>
     <nav aria-label="Page sections">
-      <a href="#snapshot"><span class="ix">01</span>Account Snapshot</a>
-      <a href="#campaign"><span class="ix">02</span>Campaign Reports</a>
-      <a href="#calls"><span class="ix">03</span>Inbound Calls</a>
-    </nav>
+<a href="#snapshot"><span class="ix">01</span>Snapshot: Last 60 Days</a>
+<a href="#snapshot-30"><span class="ix">02</span>Snapshot: Last 30 Days</a>
+<a href="#campaign"><span class="ix">03</span>Campaign Reports</a>
+<a href="#calls"><span class="ix">04</span>Inbound Calls</a>
+</nav>
     <div class="foot">GOAL Performance Marketing<br>All conversion metrics calculated based on Leads, not Clicks.</div>
   </aside>
 
   <main class="main">
 
     <div class="strip">
-      <div class="f"><span class="l">Reporting period</span><span class="v">Last 60 days · Oct 10 to Dec 8, 2026</span></div>
+      <div class="f"><span class="l">Reporting period</span><span class="v">Last 60 days · Oct 24 to Dec 22, 2026<br>Last 30 days · Nov 23 to Dec 22, 2026</span></div>
       <div class="f"><span class="l">Lines</span><span class="v">Auto · Home · MO + KS</span></div>
       <div class="f"><span class="l">Lead source</span><span class="v">GOAL branded campaigns</span></div>
       <span class="badge">4 reports</span>
     </div>
 
     <section class="block" id="snapshot">
-      <div class="bhead"><span class="ix">01</span><div><h2>Account Snapshot</h2><p>Auto + Home (MO + KS) · Last 60 days · Oct 10 to Dec 8, 2026</p></div></div>
-      <div class="kgrid">
-        <div class="kc"><div class="v">238</div><div class="k">Leads</div><div class="d">Auto + Home</div></div>
-        <div class="kc"><div class="v">50%</div><div class="k">Contact Rate</div><div class="d">118 of 238 leads</div></div>
-        <div class="kc"><div class="v">39.1%</div><div class="k">Quote Rate</div><div class="d">93 of 238 leads</div></div>
-        <div class="kc hl"><div class="v">$488</div><div class="k">CPA</div><div class="d">Cost per policy · 6 bound</div></div>
-        <div class="kc"><div class="v">6</div><div class="k">Policies Bound</div><div class="d">Auto + Home</div></div>
-        <div class="kc"><div class="v">21</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
-      </div>
-    </section>
+<div class="bhead"><span class="ix">01</span><div><h2>Account Snapshot: Last 60 Days</h2><p>Auto + Home (MO + KS) · Oct 24 to Dec 22, 2026</p></div></div>
+<div class="kgrid">
+<div class="kc"><div class="v">264</div><div class="k">Leads</div><div class="d">Auto + Home</div></div>
+<div class="kc"><div class="v">56%</div><div class="k">Contact Rate</div><div class="d">148 of 264 leads</div></div>
+<div class="kc"><div class="v">44.3%</div><div class="k">Quote Rate</div><div class="d">117 of 264 leads</div></div>
+<div class="kc hl"><div class="v">$416</div><div class="k">CPA</div><div class="d">Cost per policy · 8 bound</div></div>
+<div class="kc"><div class="v">8</div><div class="k">Policies Bound</div><div class="d">Auto + Home</div></div>
+<div class="kc"><div class="v">20</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
+</div>
+</section>
 
-    <section class="block" id="campaign">
-      <div class="bhead"><span class="ix">02</span><div><h2>Campaign Reports</h2><p>Results for each campaign, with source types, funnel, and recommendations</p></div></div>
+<section class="block" id="snapshot-30">
+<div class="bhead"><span class="ix">02</span><div><h2>Account Snapshot: Last 30 Days</h2><p>Auto + Home (MO + KS) · Nov 23 to Dec 22, 2026</p></div></div>
+<div class="kgrid">
+<div class="kc"><div class="v">157</div><div class="k">Leads</div><div class="d">Auto + Home</div></div>
+<div class="kc"><div class="v">55%</div><div class="k">Contact Rate</div><div class="d">86 of 157 leads</div></div>
+<div class="kc"><div class="v">42.7%</div><div class="k">Quote Rate</div><div class="d">67 of 157 leads</div></div>
+<div class="kc hl"><div class="v">$398</div><div class="k">CPA</div><div class="d">Cost per policy · 5 bound</div></div>
+<div class="kc"><div class="v">5</div><div class="k">Policies Bound</div><div class="d">Auto + Home</div></div>
+<div class="kc"><div class="v">14</div><div class="k">Inbound Calls</div><div class="d">Direct from prospects</div></div>
+</div>
+</section>
+
+<section class="block" id="campaign">
+      <div class="bhead"><span class="ix">03</span><div><h2>Campaign Reports</h2><p>Results for each campaign over the last 60 days and the last 30 days</p></div></div>
       <div class="rgrid">
         <a class="rc" href="reports/blended-campaign-performance-last-60-days.html">
           <div class="rtop"><span class="badge">Auto + Home</span></div>
           <h3>Blended Campaign Performance</h3>
           <p>Both campaigns together: key metrics, performance by campaign and source type, conversion funnel, and recommendations.</p>
-          <div class="stats"><div class="st"><div class="n">238</div><div class="l">Leads</div></div><div class="st"><div class="n">6</div><div class="l">Bound</div></div><div class="st hl"><div class="n">$488</div><div class="l">CPA</div></div></div>
+<div class="sper">Last 60 days</div><div class="stats"><div class="st"><div class="n">264</div><div class="l">Leads</div></div><div class="st"><div class="n">8</div><div class="l">Bound</div></div><div class="st hl"><div class="n">$416</div><div class="l">CPA</div></div></div>
+<div class="sper">Last 30 days</div><div class="stats"><div class="st"><div class="n">157</div><div class="l">Leads</div></div><div class="st"><div class="n">5</div><div class="l">Bound</div></div><div class="st hl"><div class="n">$398</div><div class="l">CPA</div></div></div>
           <div class="go">Open report <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
         </a>
         <a class="rc" href="reports/home-campaign-performance-last-60-days.html">
           <div class="rtop"><span class="badge">Home</span></div>
           <h3>Home Campaign</h3>
           <p>Key metrics, performance by source type, conversion funnel, and recommendations.</p>
-          <div class="stats"><div class="st"><div class="n">123</div><div class="l">Leads</div></div><div class="st"><div class="n">2</div><div class="l">Bound</div></div><div class="st hl"><div class="n">$718</div><div class="l">CPA</div></div></div>
+<div class="sper">Last 60 days</div><div class="stats"><div class="st"><div class="n">133</div><div class="l">Leads</div></div><div class="st"><div class="n">2</div><div class="l">Bound</div></div><div class="st hl"><div class="n">$801</div><div class="l">CPA</div></div></div>
+<div class="sper">Last 30 days</div><div class="stats"><div class="st"><div class="n">80</div><div class="l">Leads</div></div><div class="st"><div class="n">1</div><div class="l">Bound</div></div><div class="st hl"><div class="n">$968</div><div class="l">CPA</div></div></div>
           <div class="go">Open report <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
         </a>
         <a class="rc" href="reports/auto-campaign-performance-last-60-days.html">
           <div class="rtop"><span class="badge">Auto</span></div>
           <h3>Auto Campaign</h3>
           <p>Key metrics, performance by source type, conversion funnel, and recommendations.</p>
-          <div class="stats"><div class="st"><div class="n">115</div><div class="l">Leads</div></div><div class="st"><div class="n">4</div><div class="l">Bound</div></div><div class="st hl"><div class="n">$373</div><div class="l">CPA</div></div></div>
+<div class="sper">Last 60 days</div><div class="stats"><div class="st"><div class="n">131</div><div class="l">Leads</div></div><div class="st"><div class="n">6</div><div class="l">Bound</div></div><div class="st hl"><div class="n">$288</div><div class="l">CPA</div></div></div>
+<div class="sper">Last 30 days</div><div class="stats"><div class="st"><div class="n">77</div><div class="l">Leads</div></div><div class="st"><div class="n">4</div><div class="l">Bound</div></div><div class="st hl"><div class="n">$255</div><div class="l">CPA</div></div></div>
           <div class="go">Open report <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
         </a>
       </div>
     </section>
 
     <section class="block" id="calls">
-      <div class="bhead"><span class="ix">03</span><div><h2>Inbound Calls</h2><p>Calls from prospects who saw your GOAL ads</p></div></div>
+      <div class="bhead"><span class="ix">04</span><div><h2>Inbound Calls</h2><p>Calls from prospects who saw your GOAL ads</p></div></div>
       <div class="rgrid">
         <a class="rc" href="reports/inbound-call-performance-last-60-days.html">
           <div class="rtop"><span class="badge">Inbound Calls</span></div>
           <h3>Inbound Call Performance</h3>
-          <p>Answer rate, last 30 vs. last 60 days, call funnel, pickup speed, and recommendations.</p>
+          <p>Oct 10 to Dec 8, 2026: answer rate, call funnel, pickup speed, and recommendations.</p>
           <div class="stats"><div class="st"><div class="n">21</div><div class="l">Calls</div></div><div class="st"><div class="n">62%</div><div class="l">Answered</div></div><div class="st hl"><div class="n">1</div><div class="l">Bound</div></div></div>
           <div class="go">Open report <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
         </a>
       </div>
     </section>
 
-    <div class="mfoot"><span>All conversion metrics calculated based on Leads, not Clicks.</span><span>GOAL · Last 60 days · Oct 10 to Dec 8, 2026</span></div>
+    <div class="mfoot"><span>All conversion metrics calculated based on Leads, not Clicks.</span><span>GOAL · Last 60 days (Oct 24 to Dec 22, 2026) and last 30 days (Nov 23 to Dec 22, 2026)</span></div>
 
   </main>
 </div>
